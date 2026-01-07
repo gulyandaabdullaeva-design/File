@@ -3,7 +3,7 @@ import React from 'react'
 const Name = () => {
   return (
     <div>
-      <h1>IT PROCRAMMA</h1>
+      <h1>AVATAR.MMA</h1>
     </div>
   )
 }

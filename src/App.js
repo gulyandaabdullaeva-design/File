@@ -1,21 +1,19 @@
 import './App.css';
 import Name from './pages/Name';
-import Classig from './pages/Classig';
-import Information from './pages/Information';
-import Page1 from './pages/Page1';
-import Page2 from './pages/Page2';
-import Biograff from './pages/Biograff';
+import Diction from './pages/Diction';
+
+
+
 
 
 function App() {
   return (
     <div className="App">
-      <Name/>
-      <Classig/>
-      <Information/>
-      <Page1/>
-      <Page2/>
-      <Biograff/>
+    <Name/>
+    <Diction/>
+    <Vatarss/>
+   
+ 
      
     </div>
   );
